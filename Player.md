@@ -3,8 +3,8 @@
 ### - Code
 <details>
 <summary>Player</summary>
-
-`using System.Collections;
+```
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -49,12 +49,14 @@ public class Player : MonoBehaviour
         Time.timeScale = 0f;
         gameover.SetActive(true);
     }
-}`
+}
+```
 </details>
 
 <details>
 <summary>PlayerController</summary>
-`using System.Collections;
+```
+using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -169,5 +171,6 @@ public class PlayerController : MonoBehaviour
         yield return new WaitForSeconds(0.2f);
         animator.SetBool("Jump", false);
     }
-}`
+}
+```
 </details>
