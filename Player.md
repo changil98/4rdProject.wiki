@@ -54,6 +54,8 @@ public class Player : MonoBehaviour
 </details>
 
 
+***
+
 <details>
 <summary>PlayerController</summary>
 ```
